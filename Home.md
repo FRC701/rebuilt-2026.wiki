@@ -1,1 +1,1 @@
-Welcome to the rebuilt-2026 wiki!
+Just click to the [Real Home Page](Rebuilt 2026).
