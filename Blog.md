@@ -2,7 +2,7 @@
 
 This page(s) will be a blog with design needs, ideas, comments, you name it.
 
-## 2026-01-16
+## 2026-01-16 (Mr. Murphy)
 
 From initial conversations today about the robot:
 
