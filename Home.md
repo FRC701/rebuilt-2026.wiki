@@ -1,1 +1,1 @@
-Just click to the [Real Home Page](Rebuilt 2026).
+Just click to the [Real Home Page](rebuilt-2026).
