@@ -15,16 +15,29 @@ Use terminology that is common with design.
 ## Chassis
 
 ## Intake
+* 2 Motors
+* Medium Difficulty
 
 ## Agitator
+* 1 Motor
+* Easy Difficulty
 
 ## Feeder
+* 2 Total
+* 1 Motor Per
+* No Estimate Difficulty
 
 ## Shooter
+* 2 Total
+* 2 Motors Per
+* Medium Difficulty
 
 ## Hood
+* Hard Difficulty
 
 ## Climber
+* 2 Motors
+* Medium Difficulty
 
 ## CANdle
 
