@@ -17,6 +17,7 @@ Use terminology that is common with design.
 ## Intake
 * 2 Motors
 * Medium Difficulty
+* Constants:10s
 
 ## Agitator
 * 1 Motor
@@ -27,19 +28,22 @@ Use terminology that is common with design.
 * 2 Total
 * 1 Motor Per
 * No Estimate Difficulty
+* Constants:30s
 
 ## Shooter
 * 2 Total
 * 2 Motors Per
 * Medium Difficulty
+* Constants:40s
 
 ## Hood
 * Hard Difficulty
+* Constants:50s
 
 ## Climber
 * 2 Motors
 * Medium Difficulty
-* Constants:10s
+* Constants:60s
 
 ## CANdle
 
