@@ -10,7 +10,7 @@ Use terminology that is common with design.
 6. Hood (aim the shooter)
 7. Climber
 8. CANdle
-9. Camera(s)
+9. Vision
 
 ## Chassis
 
@@ -41,5 +41,5 @@ Use terminology that is common with design.
 
 ## CANdle
 
-## Camera
+## Vision
 
