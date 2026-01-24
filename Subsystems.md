@@ -16,6 +16,7 @@ Use terminology that is common with design.
 
 ## Intake
 * 2 Motors
+* Requires Limit Switch
 * Medium Difficulty
 * Constants:10s
 
@@ -42,6 +43,7 @@ Use terminology that is common with design.
 
 ## Climber
 * 2 Motors
+* Requires Limit Switch
 * Medium Difficulty
 * Constants:60s
 
