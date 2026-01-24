@@ -21,6 +21,7 @@ Use terminology that is common with design.
 ## Agitator
 * 1 Motor
 * Easy Difficulty
+* Constants:20s
 
 ## Feeder
 * 2 Total
@@ -38,6 +39,7 @@ Use terminology that is common with design.
 ## Climber
 * 2 Motors
 * Medium Difficulty
+* Constants:10s
 
 ## CANdle
 
