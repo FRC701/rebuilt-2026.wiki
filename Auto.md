@@ -39,3 +39,12 @@ The idea is that shooting more balls will make shooting more reliable.
 6. Shoot balls.
 7. Drive to go over the ramp in order to start or get started picking up balls.
 
+## Climb
+
+Add these steps to the other autos.
+
+1. Drive to the side of the ladder. Note - there is no AprilTag this direction, we have to workout how to drive without an AprilTag.
+2. Align to the side of the ladder
+3. Pull up. Stop at the top.
+4. Teleop - lower
+
