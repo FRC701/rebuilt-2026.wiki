@@ -15,7 +15,7 @@ Use terminology that is common with design.
 ## Chassis
 
 ## Intake
-* 2 Motors
+* 4 Motors
 * Requires Limit Switch
 * Medium Difficulty
 * Constants:10s
@@ -50,4 +50,5 @@ Use terminology that is common with design.
 ## CANdle
 
 ## Vision
+* 4 Cameras
 
