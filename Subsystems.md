@@ -15,7 +15,7 @@ Use terminology that is common with design.
 ## Chassis
 
 ## Intake
-* 4 Motors
+* 2 Motors
 * Requires Limit Switch
 * Medium Difficulty
 * Constants:10s
