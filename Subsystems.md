@@ -19,8 +19,8 @@ Use terminology that is common with design.
 * Requires Limit Switch
 * Medium Difficulty
 * Constants:10s
-* 88/3 gear ratio 
-* 121.5 (148.5) degrees fully extended 159 (111) degrees retracted
+* 70/1 gear ratio 
+* Degrees Needed
 
 ## Agitator
 * 1 Motor
