@@ -21,3 +21,31 @@ The CANdle subsystem can accept any of the Animation types or SolidColor class i
 8. SingleFadeAnimation
 9. StrobeAnimation
 10. TwinkleAnimation
+11. TwinkleOffAnimation
+
+That's 11 methods that are all the same except for the type of animation.
+
+For example:
+
+```java
+public LEDs(SolidColor leds) {
+  m_Candle.setControl(leds);
+}
+```
+
+The CANdle subsystem will be responsible for setting the configuration of the CANdle as well as passing through the LED settings. For example, for the LED strip that we are currently using, configuration might look like:
+
+```java
+  static final int kCandleID = 1; // kCandleID might go in Constants.
+  private CANdle m_Candle = new CANdle(kCandleID);
+
+  /** Creates a new candle. */
+  public Candle() {
+    m_Candle
+        .getConfigurator()
+        .apply(new LEDConfigs().withStripType(StripTypeValue.GRB).withBrightnessScalar(1.0));
+        // Our strip type is GRB.
+  }
+```
+
+Note that the CANdle subsystem does not need a periodic. The LEDs will always remain at the last setting.
