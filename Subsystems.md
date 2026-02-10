@@ -51,6 +51,8 @@ Use terminology that is common with design.
 
 ## CANdle
 
+See [CANdle Subsystem](CANdle-Subsystem)
+
 ## Vision
 * 4 Cameras
 
