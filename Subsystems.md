@@ -27,7 +27,7 @@ Use terminology that is common with design.
 
 ## Feeder
 * 1 Motor
-* No Estimate Difficulty
+* Easy Difficulty
 * Constants:30s
 
 ## Shooter
