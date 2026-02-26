@@ -19,8 +19,6 @@ Use terminology that is common with design.
 * Requires Limit Switch
 * Medium Difficulty
 * Constants:10s
-* 70/1 gear ratio 
-* Degrees Needed
 
 ## Agitator
 * 1 Motor
@@ -28,8 +26,7 @@ Use terminology that is common with design.
 * Constants:20s
 
 ## Feeder
-* 2 Total
-* 1 Motor Per
+* 1 Motor
 * No Estimate Difficulty
 * Constants:30s
 
