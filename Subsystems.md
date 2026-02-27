@@ -20,15 +20,10 @@ Use terminology that is common with design.
 * Medium Difficulty
 * Constants:10s
 
-## Agitator Left
-* 1 Motor
-* Easy Difficulty
-* Constant:21
-
-## Agitator Right
-* 1 Motor
-* Easy Difficulty
-* Constant:22
+## Agitator
+* 2 Total
+* 1 Motor Each
+* Constants:20s
 
 ## Feeder
 * 1 Motor
