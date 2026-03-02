@@ -51,5 +51,4 @@ Use terminology that is common with design.
 See [CANdle Subsystem](CANdle-Subsystem)
 
 ## Vision
-* 4 Cameras
-
+* 2 Limelight 4 cameras running PhotonVision for AprilTag tracking for field relative pose determination
