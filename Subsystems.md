@@ -1,4 +1,5 @@
 What subsystems do we need?
+TODO- Add link to CAD/image of finished bot
 
 Use terminology that is common with design.
 
@@ -7,13 +8,17 @@ Use terminology that is common with design.
 3. Agitator
 4. Feeder (move the fuel to the shooter)
 5. Shooter (pre-shooter and shooter)
-6. Hood (aim the shooter)
-7. Climber
-8. CANdle
-9. Vision
+6. Climber
+7. CANdle
+8. Vision
 
 ## Chassis
+### Swerve
+* 1x Canivore for CANbus
+* 1x Pigeon IMU/gyro for heading
+* 4x MK4i modules (Each module has 2x Kraken 60 motors and 1x running on CANbus)
 
+### Tuning
 ## Intake
 * 2 Motors
 * Requires Limit Switch
@@ -51,4 +56,7 @@ Use terminology that is common with design.
 See [CANdle Subsystem](CANdle-Subsystem)
 
 ## Vision
-* 2 Limelight 4 cameras running PhotonVision for AprilTag tracking for field relative pose determination
+* 2x Limelight 4 cameras running PhotonVision for AprilTag tracking for field relative pose determination
+(1x Limelight camera faces backwards and is aligned to the extended climber)
+(1x Limelight Camera faces sideways and is rotated 90 degrees)
+* 1x driver camera facing intake
