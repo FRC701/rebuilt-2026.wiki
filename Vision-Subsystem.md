@@ -1,8 +1,5 @@
-#### Robovikes SimpleLimelight Repo for LimeLight Testing and Experimentation
 
-Robovikes uses the Limelight Coprocessor and PhotonVision for robot computer vision. This repo is for testing and experimentation for simple Limelight tasks.
-
-#### Limelight Standard Operating Procedure
+## Limelight Standard Operating Procedure
 
 Here is a standard operating procedure for getting a Limelight using photonvision working for the RoboVikes team.
 
@@ -16,39 +13,28 @@ For information about how to install the Limelight software and access the dashb
 ### Necessary Equipment
 
 - Computer with Windows
-- USB micro b  to USB port (v2 or 2+)
-- USB type C to USB port (v3)
-- Limelight v2 or v3 (https://limelightvision.io/collections/products)
-- PhotonVision calibration sheet, calipers, with clipboard, and tape
-
-### Determine Limelight version:
-
-- Open the limelight by removing the 4x 1.5 mm start screws
-- Remove lid
-- Locate version info. The version should be v1, 2, 2+, or 3.
-
-Robovikes has Limelight v2 and v3
+- USB type C to USB port
+- Robovikes has Limelight v3A and v4 (https://limelightvision.io/collections/products)
+- PhotonVision calibration sheet, calipers/measuring tape, with clipboard, and tape
 
 ### Install software
 
 - Download and install Limelight usb drivers (https://limelightvision.io/pages/downloads)
-- Download and install Balena Etcher (https://etcher.balena.io/)
-- Download the latest PhotonVision firmware image release [here](https://github.com/PhotonVision/photonvision/releases) (e.g. `photonvision-v2024.1.4-linuxarm64-image_limelight2.xz`)
+- Download and install RaspberryPi Imager (v2.0.0 only)
+- Download the latest PhotonVision firmware image release [here](https://github.com/PhotonVision/photonvision/releases) (e.g. `photonvision-v2026.3.1-linuxarm64_RaspberryPi.img.xz`)
 - Connect usb cable to Limelight and plug into computer. If it doesn't show up, make sure you have installed the Limelight USB drivers correctly
-- Open BalenaEtcher
+- Open RaspberryPi imager
 - Flash PhotonVision firmware
 - Install firmware on Limelight 
+- [Install photonVision library]
+(https://docs.photonvision.org/en/latest/docs/programming/photonlib/adding-vendordep.html)
 
-- Install photonVision library
-
-https://docs.photonvision.org/en/latest/docs/programming/photonlib/adding-vendordep.html
-
-## V2, V2+
-
-- Wire it up following these instructions https://docs.photonvision.org/en/latest/docs/installation/wiring.html
-Network according to the diagram below: (https://docs.photonvision.org/en/latest/docs/installation/networking.html)
-- Add passive 12 volt passive PoE ethernet to the coprocessor side or power it directly using +12V to the PDV/PDB or or a power bank on the micro USB (if allowed by this year’s rules).
+## Wiring
+- Wire it up following these instructions: https://docs.limelightvision.io/docs/docs-limelight/getting-started/limelight-4#2-wiring-limelight-4
 - Connect the Limelight to a network (through radio, router or switch) that is shared by the laptop.
+<img width="580" height="371" alt="image" src="https://github.com/user-attachments/assets/f8bd27b8-16e0-4533-9827-763eb713fb4b" />
+
+## Setup
 - Power on limelight
 - Connect to RoboRio
 - In browser connect to photon vision at the address `photonvision.local:5800`
