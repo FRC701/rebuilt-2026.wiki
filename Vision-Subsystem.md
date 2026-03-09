@@ -1,5 +1,5 @@
 
-## Limelight Standard Operating Procedure
+## Limelight Standard Operating Procedure (work in progress)
 
 Here is a standard operating procedure for getting a Limelight using photonvision working for the RoboVikes team.
 
@@ -51,7 +51,7 @@ For information about how to install the Limelight software and access the dashb
     - In the camera pipeline window, use the interface to update the camera name and pipeline.
         - Note: the camera name must match the
         - Rename Camera to photonvision (default is Camera_Module_v1 and each camera name must be unique?)
-        - Rename Pipeline to AprilTag2024
+        - Rename Pipeline to AprilTag2026
         - Select Type AprilTag
 
  
@@ -79,8 +79,8 @@ For information about how to install the Limelight software and access the dashb
 `Add PortForwarder.add(5800, "photonvision.local", 5800);`
 
 ## Camera Streams (For dashboard?):
-Cameras will stream on ports `1181` and `1182` for the first camera and `1183` and `1184` for the second camera.
 
+-Cameras will stream on ports `1181` and `1182` for the first camera and `1183` and `1184` for the second camera.
 - Once connected and ready to connect to the RoboRIO, set a static IP to `10.7.1.11` for the first Limelight and `10.7.1.12` for the second Limelight.
 
 ## Observing results
