@@ -20,8 +20,8 @@ For information about how to install the Limelight software and access the dashb
 ### Install software
 
 - Download and install Limelight usb drivers (https://limelightvision.io/pages/downloads)
-- Download and install RaspberryPi Imager (v2.0.0 only)
-- Download the latest PhotonVision firmware image release [here](https://github.com/PhotonVision/photonvision/releases) (e.g. `photonvision-v2026.3.1-linuxarm64_RaspberryPi.img.xz`)
+- Download and install RaspberryPi Imager (https://github.com/raspberrypi/rpi-imager/releases) (v2.0.0 only)
+- Download the latest PhotonVision firmware image release [here](https://github.com/PhotonVision/photonvision/releases)
 - Connect usb cable to Limelight and plug into computer. If it doesn't show up, make sure you have installed the Limelight USB drivers correctly
 - Open RaspberryPi imager
 - Flash PhotonVision firmware
