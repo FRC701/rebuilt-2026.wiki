@@ -37,13 +37,11 @@ For information about how to install the Limelight software and access the dashb
 ## Setup
 - Power on limelight
 - Connect to RoboRio
-- In browser connect to photon vision at the address `photonvision.local:5800`
+- In browser connect to photon vision at the address `photonvision0.local:5800` for forward camera
+- In browser connect to photon vision at the address `photonvision1.local:5800` for reverse camera
+- In browser connect to photon vision at the address `photonvision2.local:5800` for right camera
 
 - Set Team Number to `701`
-- Import Settings
-    - Hardware Config `hardwareConfig.json`
-    - AprilTag Layout `AprilTagLayout`
-- Set Static IP to `10.7.1.11` for first camera and `10.7.1.12` for second camera
 - On Dashboard
     - Under Cameras, turn off Driver Mode
     - Click APRILTAG
@@ -65,7 +63,7 @@ For information about how to install the Limelight software and access the dashb
 - Tape the sheet to a clipboard or piece of wood with a large border.
 - You must calibrate at least one resolution to get 3d pose estimates 
 - Go to Cameras tab
-- For best distance and pose estimation results, calibrate at a resolution of at least 960 x 720.
+- For best distance and pose estimation results, calibrate at a resolution of at least 640 x 480.
 - Follow calibration instructions.
 - Start calibration.                              
 - Move board around until colored lines appear and collect an image. Repeat at least 12 times. More is better. 
