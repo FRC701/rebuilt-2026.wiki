@@ -48,7 +48,7 @@ For information about how to install the Limelight software and access the dashb
         - Select AprilTag 36h11 (6.5in)
     - In the camera pipeline window, use the interface to update the camera name and pipeline.
         - Note: the camera name must match the
-        - Rename Camera to photonvision (default is Camera_Module_v1 and each camera name must be unique?)
+        - Rename photonvision (Default) to photonvision0,photonvision1, photonvision2 - each camera name must be unique
         - Rename Pipeline to AprilTag2026
         - Select Type AprilTag
 
