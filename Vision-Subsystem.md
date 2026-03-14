@@ -58,6 +58,7 @@ For information about how to install the Limelight software and access the dashb
 
 ## Calibration
 
+
 - Print the PhotonVision chessboard 8x8x1 calibration sheet (`calibrationTarget-Chessboard.pdf`)
 - Measure the square with calipers - should be close to 1". Write actual value (e.g. 0.97") in.
 - Tape the sheet to a clipboard or piece of wood with a large border.
@@ -69,6 +70,12 @@ For information about how to install the Limelight software and access the dashb
 - Move board around until colored lines appear and collect an image. Repeat at least 12 times. More is better. 
 - Save calibration.
 - Repeat calibration for other resolutions. The higher the resolution, the lower frame rate.
+
+
+
+- If you have a [calib.io](https://calib.io/) ChArUco Target you will have to enter the paramaters of your target. For example if your target says “9x12 | Checker Size: 30 mm | Marker Size: 22 mm | Dictionary: ArUco DICT 5x5”, you would have to set the board type to Dict_5x5_1000, the pattern spacing to 1.1811 in (30 mm converted to inches), the marker size 0.866142 in (22 mm converted to inches), the board width to 12 and the board height to 9. If you chose the wrong tag family the board wont be detected during calibration. If you swap the width and height your calibration will have a very high error.
+
+
 
 ## Port Forwarding
 
